@@ -1,4 +1,5 @@
 Fallout 4 RT Installer (GOG version)
+
 One window that installs theSchizz92's Fallout 4 ray tracing renderer, version 1.3, for the GOG Game of the Year Edition.
 It downloads the source code from GitHub, builds it on your own PC and puts it into a separate copy of your game. Your GOG installation isn't changed.
 Download the newest version
